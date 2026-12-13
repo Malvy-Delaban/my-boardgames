@@ -303,10 +303,10 @@ const boardGames = [
             "Comp"
         ],
         ratings: {
-            gameplayLulu: 0,
-            gameplayMalvy: 0,
-            visualLulu: 0,
-            visualMalvy: 0,
+            gameplayLulu: 70,
+            gameplayMalvy: 70,
+            visualLulu: 70,
+            visualMalvy: 78,
         }
     },
     {
@@ -434,7 +434,7 @@ const boardGames = [
         ratings: {
             gameplayLulu: 32,
             gameplayMalvy: 36,
-            visualLulu: 75,
+            visualLulu: 72,
             visualMalvy: 66,
         }
     },
@@ -582,8 +582,8 @@ const boardGames = [
         ratings: {
             gameplayLulu: 45,
             gameplayMalvy: 42,
-            visualLulu: 80,
-            visualMalvy: 78,
+            visualLulu: 75,
+            visualMalvy: 72,
         }
     },
     {
