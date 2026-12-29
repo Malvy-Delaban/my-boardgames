@@ -187,17 +187,6 @@ const wishlist = [
         dateAdded: "10/11/2026"
     },
     {
-        name: "Sweet Lands",
-        extensionOf: "",
-        price: 76.50,
-        gameplayLink: "https://www.youtube.com/watch?v=L7jN7JLFBQA",
-        wantsIt: {
-            lulu: 3,
-            malvy: 3,
-        },
-        dateAdded: "10/11/2026"
-    },
-    {
         name: "Tianxia",
         extensionOf: "",
         price: 49.50,

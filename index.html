@@ -498,11 +498,30 @@
         width: 7rem;
         height: auto;
     }
+
+    .ugly-games-button {
+        width: 3rem;
+        height: 3rem;
+        position: absolute;
+        top: 2rem;
+        left: 2rem;
+        cursor: pointer;
+        filter: invert();
+        opacity: 50%;
+    }
+
+    .ugly-games-button:hover {
+        transition: 0.3s;
+        opacity: 70%;
+        transform: scale(1.3) rotate(5deg);
+    }
 </style>
 
 <!-- HTML -->
 
 <body>
+    <img class="ugly-games-button" id="ugly-icon" src="assets/hide-icon.png" onclick="hideUgly()"
+        title="Display Ugly Games">
     <div id="game-focus-container" class="game-focus-container game-focuse-disabled">
         <div class="game-focus-background-close" onclick="closeFocus()"></div>
         <div class="game-focus-window">
@@ -860,8 +879,9 @@
 
     function setDisplayGameNumber(gameNbms) {
         const textElement = document.getElementById("game-number");
+        const hiddens = gameNbms[2] - gameNbms[0] - gameNbms[1];
         if (gameNbms[0] > 0)
-            textElement.innerHTML = `${gameNbms[0]} games and ${gameNbms[1]} extensions found`;
+            textElement.innerHTML = `${gameNbms[0]} games and ${gameNbms[1]} extensions found` + (hiddens?` (${hiddens} hidden games)`:``);
         else
             textElement.innerHTML = "No games found with selected filters";
     }
@@ -988,6 +1008,8 @@
                 game.isDisplayed = false;
             if (playerFilterStatus && (playerFilterNumber < game.playerMin || playerFilterNumber > game.playerMax))
                 game.isDisplayed = false;
+            if (game.gamemodes.includes("Hideux") && !areUglyGamesDisplayed)
+                game.isDisplayed = false;
         });
         setDisplayGameNumber(getValidGameNumber(collection));
         fillCollectionContainer(collection);
@@ -1002,7 +1024,7 @@
             else if (game.isDisplayed && game.extensionOf)
                 extensionNmb++;
         });
-        return [gameNmb, extensionNmb];
+        return [gameNmb, extensionNmb, collection.length];
     }
 
     function getGameFromName(name) {
@@ -1023,6 +1045,16 @@
         return game;
     }
 
+    function hideUgly() {
+        areUglyGamesDisplayed = !areUglyGamesDisplayed;
+        const icon = document.getElementById("ugly-icon");
+        if (areUglyGamesDisplayed)
+            icon.src = "assets/eye-icon.png"
+        else
+            icon.src = "assets/hide-icon.png"
+        applyCurrentFilters()
+    }
+
     // INIT VARIABLES
     const url = new URL(window.location);
     var focusGame = null;
@@ -1036,9 +1068,11 @@
     const defaultCollection = getCollection();
     var collection = defaultCollection;
     const gamesImgPath = "assets/games/";
+    var areUglyGamesDisplayed = false;
 
     // SET DEFAULT DISPLAY
     defaultSelection();
+    applyCurrentFilters();
     setDisplayGameNumber(getValidGameNumber(collection));
     fillCollectionContainer(collection);
 

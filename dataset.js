@@ -271,10 +271,10 @@ const boardGames = [
             "Party Game"
         ],
         ratings: {
-            gameplayLulu: 0,
-            gameplayMalvy: 0,
-            visualLulu: 0,
-            visualMalvy: 0,
+            gameplayLulu: 66,
+            gameplayMalvy: 68,
+            visualLulu: 73,
+            visualMalvy: 74,
         }
     },
     {
@@ -287,8 +287,8 @@ const boardGames = [
             "Comp"
         ],
         ratings: {
-            gameplayLulu: 67,
-            gameplayMalvy: 68,
+            gameplayLulu: 64,
+            gameplayMalvy: 66,
             visualLulu: 76,
             visualMalvy: 74,
         }
@@ -741,7 +741,8 @@ const boardGames = [
         playerMax: 17,
         gamemodes: [
             "Comp",
-            "Party Game"
+            "Party Game",
+            "Hideux"
         ],
         ratings: {
             gameplayLulu: 0,
@@ -895,6 +896,153 @@ const boardGames = [
             gameplayMalvy: 0,
             visualLulu: 0,
             visualMalvy: 0,
+        }
+    },
+    {
+        name: "Sweet Lands",
+        slug: "sweet-lands",
+        gameLength: 120,
+        playerMin: 1,
+        playerMax: 4,
+        gamemodes: [
+            "Comp"
+        ],
+        ratings: {
+            gameplayLulu: 0,
+            gameplayMalvy: 0,
+            visualLulu: 0,
+            visualMalvy: 0,
+        }
+    },
+    {
+        name: "7 Yokai",
+        slug: "7-yokai",
+        gameLength: 60,
+        playerMin: 3,
+        playerMax: 4,
+        gamemodes: [
+            "Comp"
+        ],
+        ratings: {
+            gameplayLulu: 0,
+            gameplayMalvy: 0,
+            visualLulu: 0,
+            visualMalvy: 0,
+        }
+    },
+    {
+        name: "Rebirth",
+        slug: "rebirth",
+        gameLength: 120,
+        playerMin: 2,
+        playerMax: 4,
+        gamemodes: [
+            "Comp"
+        ],
+        ratings: {
+            gameplayLulu: 0,
+            gameplayMalvy: 0,
+            visualLulu: 0,
+            visualMalvy: 0,
+        }
+    },
+    {
+        name: "Eternal Decks",
+        slug: "eternal-decks",
+        gameLength: 60,
+        playerMin: 1,
+        playerMax: 4,
+        gamemodes: [
+            "Coop"
+        ],
+        ratings: {
+            gameplayLulu: 0,
+            gameplayMalvy: 0,
+            visualLulu: 0,
+            visualMalvy: 0,
+        }
+    },
+    {
+        name: "Black Rose Wars Renaissance",
+        slug: "black-rose-wars-renaissance",
+        gameLength: 120,
+        playerMin: 1,
+        playerMax: 4,
+        gamemodes: [
+            "Comp"
+        ],
+        ratings: {
+            gameplayLulu: 0,
+            gameplayMalvy: 0,
+            visualLulu: 0,
+            visualMalvy: 0,
+        }
+    },
+    {
+        name: "Arcs Conflict and Collapse in the Reach",
+        slug: "arcs-conflict-and-collapse-in-the-reach",
+        gameLength: 120,
+        playerMin: 2,
+        playerMax: 4,
+        gamemodes: [
+            "Comp"
+        ],
+        ratings: {
+            gameplayLulu: 0,
+            gameplayMalvy: 0,
+            visualLulu: 0,
+            visualMalvy: 0,
+        }
+    },
+    {
+        name: "Entropie",
+        slug: "entropie",
+        gameLength: 180,
+        playerMin: 1,
+        playerMax: 4,
+        gamemodes: [
+            "Comp"
+        ],
+        ratings: {
+            gameplayLulu: 0,
+            gameplayMalvy: 0,
+            visualLulu: 0,
+            visualMalvy: 0,
+        }
+    },
+    {
+        name: "Crack List",
+        slug: "crack-list",
+        gameLength: 20,
+        playerMin: 2,
+        playerMax: 8,
+        gamemodes: [
+            "Comp",
+            "Party Game",
+            "Hideux"
+        ],
+        ratings: {
+            gameplayLulu: 0,
+            gameplayMalvy: 0,
+            visualLulu: 0,
+            visualMalvy: 0,
+        }
+    },
+    {
+        name: "Smile Life",
+        slug: "smile-life",
+        gameLength: 40,
+        playerMin: 2,
+        playerMax: 6,
+        gamemodes: [
+            "Comp",
+            "Hideux"
+        ],
+        ratings: {
+            gameplayLulu: 2,
+            gameplayMalvy: 2,
+            visualLulu: 2,
+            visualMalvy: 2,
         }
     }
 ]
