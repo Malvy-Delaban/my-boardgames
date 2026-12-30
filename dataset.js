@@ -303,8 +303,8 @@ const boardGames = [
             "Comp"
         ],
         ratings: {
-            gameplayLulu: 70,
-            gameplayMalvy: 70,
+            gameplayLulu: 73,
+            gameplayMalvy: 75,
             visualLulu: 70,
             visualMalvy: 78,
         }
@@ -368,7 +368,7 @@ const boardGames = [
         ],
         ratings: {
             gameplayLulu: 75,
-            gameplayMalvy: 81,
+            gameplayMalvy: 78,
             visualLulu: 72,
             visualMalvy: 80,
         }
@@ -892,10 +892,10 @@ const boardGames = [
             "Comp"
         ],
         ratings: {
-            gameplayLulu: 0,
-            gameplayMalvy: 0,
-            visualLulu: 0,
-            visualMalvy: 0,
+            gameplayLulu: 70,
+            gameplayMalvy: 73,
+            visualLulu: 68,
+            visualMalvy: 71,
         }
     },
     {
@@ -924,10 +924,10 @@ const boardGames = [
             "Comp"
         ],
         ratings: {
-            gameplayLulu: 0,
-            gameplayMalvy: 0,
-            visualLulu: 0,
-            visualMalvy: 0,
+            gameplayLulu: 50,
+            gameplayMalvy: 64,
+            visualLulu: 65,
+            visualMalvy: 73,
         }
     },
     {
@@ -940,10 +940,10 @@ const boardGames = [
             "Comp"
         ],
         ratings: {
-            gameplayLulu: 0,
-            gameplayMalvy: 0,
-            visualLulu: 0,
-            visualMalvy: 0,
+            gameplayLulu: 88,
+            gameplayMalvy: 96,
+            visualLulu: 90,
+            visualMalvy: 94,
         }
     },
     {

@@ -1,14 +1,14 @@
 const ranksLulu = [
-    "Zombicide",
-    "Présages",
-    "The Vale of Eternity"
+    "Rebirth",
+    "Moon Colony",
+    "Zombicide"
 ];
 
 const ranksMalvy = [
+    "Rebirth",
     "Zombicide",
-    "Dominion",
     "Small World of Warcraft"
 ];
 
-const favLulu = "Magic Soirée Jeu";
-const favMalvy = "Rising Sun";
+const favLulu = "Dungeons, Dice & Danger";
+const favMalvy = "Dominion";
